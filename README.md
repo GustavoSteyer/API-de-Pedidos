@@ -1,10 +1,10 @@
 # Workshop Spring Boot 4 com JPA — API REST de pedidos
 
 [![Licença](https://img.shields.io/github/license/GustavoSteyer/workshop-springboot4-jpa)](https://github.com/GustavoSteyer/workshop-springboot4-jpa/blob/main/LICENSE)
-![Java](https://img.shields.io/badge/Java-25-orange)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.2.0-brightgreen)
-![Maven](https://img.shields.io/badge/Maven-build-blue)
-![H2](https://img.shields.io/badge/Banco-H2-lightgrey)
+[![Java](https://img.shields.io/badge/Java-25-orange)](https://www.java.com)
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.2.0-brightgreen)](https://spring.io/projects/spring-boot)
+[![Maven](https://img.shields.io/badge/Maven-build-blue)](https://maven.apache.org)
+[![H2](https://img.shields.io/badge/Banco-H2-lightgrey)](https://www.h2database.com)
 
 ## Sobre o projeto
 
@@ -23,6 +23,12 @@ classDiagram
     Order "1" --> "*" OrderItem : contém
     OrderItem "*" --> "1" Product : refere
     Product "*" -- "*" Category : pertence
+    class User {
+        Long id
+        String name
+        String email
+        String phone
+    }
     class Order {
         Instant moment
         OrderStatus orderStatus
