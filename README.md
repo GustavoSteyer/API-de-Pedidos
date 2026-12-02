@@ -127,6 +127,10 @@ A API sobe em `http://localhost:8080`. Exemplos para testar: `/users`, `/orders`
 
 O banco H2 é em memória, então os dados são recriados a cada vez que a aplicação inicia. O console do banco fica em `http://localhost:8080/h2-console` (JDBC URL `jdbc:h2:mem:testdb`, usuário `sa`, senha vazia).
 
+## Publicação (deploy)
+
+O curso traz uma etapa **opcional** de publicar a API na nuvem (Heroku com PostgreSQL), que é paga e exige cartão de crédito. Por isso **não fiz o deploy**: o projeto roda localmente, com o banco H2 em memória.
+
 ## Autor
 
 **Gustavo Baccin Steyer**
@@ -137,3 +141,5 @@ O banco H2 é em memória, então os dados são recriados a cada vez que a aplic
 ## Agradecimentos
 
 Projeto desenvolvido a partir do curso *Java COMPLETO Programação Orientada a Objetos + Projetos*, do professor Nelio Alves (Udemy / DevSuperior).
+
+O repositório original do professor, que serviu de guia, está em [acenelio/workshop-springboot4-jpa](https://github.com/acenelio/workshop-springboot4-jpa).
