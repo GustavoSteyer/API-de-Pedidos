@@ -29,6 +29,21 @@ classDiagram
         String email
         String phone
     }
+    class Payment {
+        Long id
+        Instant moment
+    }
+    class Product {
+        Long id
+        String name
+        String description
+        Double price
+        String imgUrl
+    }
+    class Category {
+        Long id
+        String name
+    }
     class Order {
         Instant moment
         OrderStatus orderStatus
