@@ -69,6 +69,7 @@ classDiagram
 
 - Consulta de **usuários, pedidos, produtos e categorias** (listar todos e buscar por id).
 - **CRUD completo de usuários**: inserir (`201`), atualizar (`200`) e excluir (`204`).
+- **Senha protegida na resposta**: o campo `password` é aceito ao cadastrar o usuário, mas nunca é devolvido pela API (`@JsonProperty` com acesso `WRITE_ONLY`).
 - Pedidos com itens, pagamento e **total calculado**.
 - **Tratamento de exceções** com resposta padronizada (ex.: `404` quando o recurso não existe):
 
