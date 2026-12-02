@@ -136,7 +136,7 @@ O curso traz uma etapa **opcional** de publicar a API na nuvem (Heroku com Postg
 
 **Gustavo Baccin Steyer**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gustavo%20Steyer-blue)](https://www.linkedin.com/in/gustavo-steyer-1aa43a357)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gustavo%20Steyer-blue)](https://www.linkedin.com/in/gustavo-steyer)
 [![GitHub](https://img.shields.io/badge/GitHub-GustavoSteyer-black)](https://github.com/GustavoSteyer)
 
 ## Agradecimentos
