@@ -1,6 +1,6 @@
-# Workshop Spring Boot 4 com JPA — API REST de pedidos
+# API de Pedidos — API REST com Spring Boot 4 e JPA
 
-[![Licença](https://img.shields.io/github/license/GustavoSteyer/workshop-springboot4-jpa)](https://github.com/GustavoSteyer/workshop-springboot4-jpa/blob/main/LICENSE)
+[![Licença](https://img.shields.io/github/license/GustavoSteyer/API-de-Pedidos)](https://github.com/GustavoSteyer/API-de-Pedidos/blob/main/LICENSE)
 [![Java](https://img.shields.io/badge/Java-25-orange)](https://www.java.com)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.2.0-brightgreen)](https://spring.io/projects/spring-boot)
 [![Maven](https://img.shields.io/badge/Maven-build-blue)](https://maven.apache.org)
@@ -115,10 +115,10 @@ Pré-requisitos: Java 25
 
 ```bash
 # clonar repositório
-git clone https://github.com/GustavoSteyer/workshop-springboot4-jpa.git
+git clone https://github.com/GustavoSteyer/API-de-Pedidos.git
 
 # entrar na pasta do projeto
-cd workshop-springboot4-jpa
+cd API-de-Pedidos
 
 # executar o projeto
 ./mvnw spring-boot:run
